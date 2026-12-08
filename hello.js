@@ -1,4 +1,5 @@
-// ეს პროგრამა ბეჭდავს მისალმებას, ჩემს სახელს და წლის ბოლომდე მიზანს
+// my first program that prints a greeting, my name and my goal for the end of the year
 console.log("Hello");
-console.log("irakli");
-console.log("მინდა წლის ბოლომდე დამოუკიდებლად შემეძლოს პროექტებზე მუშაობა");
+console.log("My name is Irakli");
+console.log("By the end of the year I want to independently build projects.");
+
